@@ -19,7 +19,7 @@ To hear when it is out, press **Watch → Custom → Releases** at the top of th
 
 ## Help
 
-[Open an issue](https://github.com/pongthru/pongthru/issues) to ask a question, report a problem or suggest a chat site. Issues are public, so leave out messages, passwords and other personal details.
+Write to [pong@plainlab.dev](mailto:pong@plainlab.dev), or see [Help](https://pongthru.github.io/support). You can also [open an issue](https://github.com/pongthru/pongthru/issues) to report a problem or suggest a chat site. Issues are public, so leave out messages, passwords and other personal details.
 
 ## About this page
 
