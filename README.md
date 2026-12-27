@@ -9,13 +9,17 @@
 
 <h3 align="center">All your chats, one table.</h3>
 
-pongthru keeps your chat accounts side by side in one Mac app, even several on the same service. Answer them from your iPhone when you're away.
+pongthru keeps your chat accounts side by side in one desktop app, even several on the same service. Answer them from your iPhone when you're away.
 
 ## Download
 
-**Nothing to download yet.** The Mac app is coming first and will be free. The iPhone app follows.
+| Your computer | Download |
+|---|---|
+| Mac with Apple silicon (M1 or later), macOS 13 or later | [pongthru for Mac](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.dmg) |
+| Windows 10 or 11, 64-bit | [pongthru for Windows (beta)](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.exe) |
+| Linux, 64-bit | [pongthru for Linux (beta)](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.AppImage) |
 
-To hear when it is out, press **Watch → Custom → Releases** at the top of this page.
+It is free, and updates itself. [How to install it](https://pongthru.github.io/support#install). The iPhone app follows.
 
 ## Help
 
@@ -23,6 +27,6 @@ Write to [pong@plainlab.dev](mailto:pong@plainlab.dev), or see [Help](https://po
 
 ## About this page
 
-This is where pongthru's downloads and updates will live. It holds no source code.
+This is where pongthru's downloads and updates live. It holds no source code.
 
 [Website](https://pongthru.github.io) · [Privacy](https://pongthru.github.io/privacy) · [Terms](https://pongthru.github.io/terms)
