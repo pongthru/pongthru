@@ -16,10 +16,10 @@ pongthru keeps your chat accounts side by side in one desktop app, even several 
 | Your computer | Download |
 |---|---|
 | Mac with Apple silicon (M1 or later), macOS 13 or later | [pongthru for Mac](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.dmg) |
-| Windows 10 or 11, 64-bit | [pongthru for Windows (beta)](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.exe) |
-| Linux, 64-bit | [pongthru for Linux (beta)](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.AppImage) |
+| Windows 10 or 11, 64-bit | [pongthru for Windows](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.exe) |
+| Linux, 64-bit | [pongthru for Linux](https://github.com/pongthru/pongthru/releases/latest/download/pongthru-latest.AppImage) |
 
-It is free, and updates itself. [How to install it](https://pongthru.github.io/support#install). The iPhone app follows.
+It is free for 3 accounts, and $19 a year for as many as you like. It updates itself. [How to install it](https://pongthru.github.io/support#install). The iPhone app is coming, and will be free.
 
 ## Help
 
